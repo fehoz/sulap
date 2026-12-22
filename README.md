@@ -1,22 +1,19 @@
 # sulap
 
-This repository holds sulap, a dependency-free TypeScript helper that makes code map on Markdown files predictable.
+With a default limit of 4865 findings, sulap is a single-purpose TypeScript program with no dependencies: point it at a path, read the short report, and use the exit status in scripts.
 
-sulap: compact md utility for code map (typescript)
 
 
 ## Documentation
 
 - [Usage guide](./USAGE.md): commands, flags and exit codes
 - [Design notes](./DESIGN.md): scope and the decisions behind the output format
-- [FAQ](./FAQ.md): common questions about code map
 - [Changelog](./CHANGELOG.md): what changed in each release
 - [Examples](./EXAMPLES.md): sample inputs and the reports they produce
 - [Releases](https://github.com/fehoz/sulap/releases) and [wiki](https://github.com/fehoz/sulap/wiki)
 
 ## Why
 
-Two details cause most bugs here. First, setext headings (underlined with === or ---) are easy to miss with a regex. Second, CommonMark and GitHub Flavored Markdown disagree on some list and table edge cases.
 
 ## Install
 
@@ -25,6 +22,17 @@ npm install github:fehoz/sulap
 ```
 
 No runtime dependencies. Tested with Node 20+.
+
+
+## Overview
+
+This repository holds sulap, a dependency-free TypeScript helper that makes code map on Markdown files predictable.
+
+sulap: compact md utility for code map (typescript)
+
+- [FAQ](./FAQ.md): common questions about code map
+
+Two details cause most bugs here. First, setext headings (underlined with === or ---) are easy to miss with a regex. Second, CommonMark and GitHub Flavored Markdown disagree on some list and table edge cases.
 
 ## Usage
 
